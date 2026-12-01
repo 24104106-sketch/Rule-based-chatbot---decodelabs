@@ -1,0 +1,27 @@
+=== Thambi Bot Chat Log ===
+[2026-12-01 19:53:17] Thambi Bot: Vanakkam! Naan Thambi Bot. Unga peru enna?
+[2026-12-01 19:53:24] User: santhiya
+[2026-12-01 19:53:26] Thambi Bot: Vanakkam Santhiya! Eppadi irukinga? Type 'help' to see all commands.
+[2026-12-01 19:53:33] Santhiya: epdi iruka
+[2026-12-01 19:53:35] Thambi Bot: Sorry, enakku purila. 'help' type pannunga.
+[2026-12-01 19:53:39] Santhiya: help
+[2026-12-01 19:53:53] Thambi Bot: Idho naan enna ellam pannuven nu list:
+  - Greetings     : hello, hi, vanakkam, how are you
+  - About Me      : what is your name, what can you do, who made you
+  - Name Memory   : my name is <name> / en peru <name>
+  - Mood Support  : share how you feel (happy, great, super, sad, tired, stress)
+  - Fun & Variety : joke, motivate me, tell me a fact
+  - Utilities     : time, date, calculate <a op b> (e.g. calculate 12 * 4)
+  - Mini Games    : play game (Guess 1-10), rock paper scissors
+  - Session Info  : stats, help
+  - Exit          : exit, quit, bye, goodbye, poitu varen
+  (Tip: Chumma Easter eggs-um try panni paarunga!)
+[2026-12-01 19:54:10] Santhiya: rock paper scissors play panuvom
+[2026-12-01 19:54:11] Thambi Bot: Sorry, enakku purila. 'help' type pannunga.
+[2026-12-01 19:54:18] Santhiya: rock paper scissors
+[2026-12-01 19:54:18] Thambi Bot: Started Rock Paper Scissors.
+[2026-12-01 19:55:03] Thambi Bot: RPS finished (W:1 L:0 D:2).
+[2026-12-01 19:55:19] Santhiya: poitu vare
+[2026-12-01 19:55:21] Thambi Bot: Sorry, enakku purila. 'help' type pannunga.
+[2026-12-01 19:55:27] Santhiya: poitu varen
+[2026-12-01 19:55:28] Thambi Bot: Poitu varen Santhiya! Take care, thirumba meet pannalam!
